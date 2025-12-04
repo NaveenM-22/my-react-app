@@ -10,7 +10,7 @@ function App() {
       <Header />
       <Router>
         <Routes>
-          <Route path="/praveen" element={<ParentComponent />} />
+          <Route path="/:slug" element={<ParentComponent />} />
         </Routes>
       </Router>
       <Footer />

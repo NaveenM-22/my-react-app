@@ -3,10 +3,23 @@ import MainContent from "./MainContent";
 import Card from "./Card";
 import Footer from "./Footer";
 import { useParams } from "react-router-dom";
+import ChildComponent from "./childComponent";
 
 //import Footer from "./Components/MainContent";
 
 function ParentComponent() {
+
+// useState   (100%)  --> temporary storage
+// useEffect      ---> value change any function need to be called
+
+
+// useContext  (90%)  ---> Props Drilling 
+
+
+// useReducer
+// useRef
+// useMemo
+
   const title = "Courses List";
   const { slug } = useParams();
   const photos = [
@@ -70,6 +83,7 @@ function ParentComponent() {
      
       <p>Header {slug == "praveen" ? 1 : 2}</p>
       <MainContent titleName={title} photos={photos} />
+      <ChildComponent dynamicSlug={slug} title={title}/>
       <Card photos={photos} />
      
     </>
