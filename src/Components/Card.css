@@ -1,0 +1,68 @@
+.Card {
+  /* Layout & Spacing */
+  display: flex;
+  flex-direction: column; /* Stacks children vertically */
+  padding: 20px;
+  margin: 10px; /* Provides spacing if a gap property isn't used by a parent container */
+
+  /* Appearance (Borders, Shadows, Background) */
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0; /* A subtle, modern border */
+  border-radius: 10px; /* Softly rounded corners */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Adds depth */
+
+  /* Size & Responsiveness */
+  width: 100%; /* Default width */
+  max-width: 300px; /* Constrains the maximum width of a single card */
+  box-sizing: border-box; /* Ensures padding doesn't increase the width */
+
+  /* Transition for a smooth user experience */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.Card:hover {
+  transform: translateY(-5px); /* Lifts the card slightly on hover */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow on hover */
+}
+
+/* Typography and Content Styling */
+.Card h4 {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 15px; /* Space below the H4 title */
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.Card p {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 5px; /* Spacing between P tags */
+}
+
+/* Image Styling */
+.Card img {
+  width: 100%; /* Image takes the full width of the card's content area */
+  height: auto;
+  border-radius: 5px; /* Matches card aesthetic */
+  margin-top: 10px;
+  margin-bottom: 15px;
+  object-fit: cover; /* Ensures image covers area nicely without stretching */
+}
+
+/* Link Styling */
+.Card a {
+  display: inline-block; /* Allows margin/padding on the link */
+  margin-top: 15px;
+  padding: 8px 12px;
+  background-color: #007bff; /* Primary Action Color */
+  color: white;
+  text-decoration: none; /* Removes underline */
+  border-radius: 5px;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+.Card a:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
